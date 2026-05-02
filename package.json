@@ -12,7 +12,7 @@
     "seed": "ts-node  src/seed/seed.ts"
   },
   "dependencies": {
-    "@clerk/nextjs": "^4.29.6",
+    "@clerk/nextjs": "^7.3.0",
     "@clerk/themes": "^1.7.9",
     "@headlessui/react": "^1.7.17",
     "@heroicons/react": "^2.1.1",
@@ -22,9 +22,9 @@
     "@tremor/react": "3.15.1",
     "@vercel/analytics": "^1.1.2",
     "clsx": "^2.1.1",
-    "imagekit": "^4.1.4",
-    "next": "14.1.0",
-    "next-intl": "^3.11.1",
+    "imagekit": "^6.0.0",
+    "next": "16.2.4",
+    "next-intl": "^4.9.1",
     "react": "^18",
     "react-confetti": "^6.1.0",
     "react-dom": "^18",
